@@ -1,4 +1,61 @@
+# Análisis de Datos del Campeonato Mundial de Fórmula 1
 
+## 1. Introducción
+
+El presente proyecto tiene como objetivo analizar información histórica del Campeonato Mundial de Fórmula 1 utilizando herramientas de ciencia de datos.
+
+## 2. Marco Teórico
+
+### Pandas
+
+Pandas es una biblioteca de Python utilizada para la manipulación y análisis de datos estructurados mediante DataFrames.
+
+### SQLite
+
+SQLite es un sistema de gestión de bases de datos relacional ligero que almacena la información en un único archivo.
+
+### Matplotlib
+
+Matplotlib es una biblioteca de visualización de datos que permite generar gráficos estadísticos y exploratorios.
+
+## 3. Descripción del Dataset
+
+Se utilizó el dataset "Formula 1 World Championship (1950-2024)".
+
+## 4. Descripción de los Pasos Realizados
+
+### Paso 1: Carga de los datos
+
+### Paso 2: Creación de la base de datos SQLite
+
+### Paso 3: Consultas SQL
+
+### Paso 4: Generación de visualizaciones
+
+## 4.1 Visualizaciones Generadas
+
+### Visualización 1: Número de carreras por temporada
+
+### Visualización 2: Pilotos con mayor número de participaciones
+
+### Visualización 3: Distribución de posiciones finales
+
+### Visualización 4: Circuitos con mayor número de carreras
+
+### Visualización 5: Consulta desde SQLite
+
+## 5. Conclusiones
+
+- Se utilizaron archivos CSV y SQLite.
+- Se empleó Pandas para el análisis de datos.
+- Se generaron visualizaciones con Matplotlib.
+
+## 6. Bibliografía
+
+- Formula 1 World Championship Dataset (Kaggle)
+- Documentación de Pandas
+- Documentación de SQLite
+- Documentación de Matplotlib
 
 **Análisis de Datos del Campeonato Mundial de Fórmula 1**
 1. Introducción
