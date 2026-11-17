@@ -1,8 +1,15 @@
-# Análisis de Datos del Campeonato Mundial de Fórmula 1
+En la wiki del repositorio de GitHub se debe crear el siguiente informe:
+1. Introducción / 2. Marco teórico de las tecnologías/librerías usadas / 3. Descripción del dataset usado / 4. Descripción de los pasos realizados en el proyecto / 4.1. Incluir una breve descripción de las visualizaciones generadas / 5. Conclusiones / 6. Bibliografía
 
+# Trabajo académico final escrito: Análisis de datos del Campeonato Mundial de Fórmula 1
+**Autores**
+- Marcelo Jaime Quispe Ccachuco
+- Víctor Hugo Chirinos Barrios
 ## 1. Introducción
 
-El presente proyecto tiene como objetivo analizar información histórica del Campeonato Mundial de Fórmula 1 utilizando herramientas de ciencia de datos.
+La Fórmula 1 es la máxima categoría del automovilismo mundial y genera una gran cantidad de información relacionada con pilotos, escuderías, circuitos, carreras y resultados históricos. El análisis de estos datos permite identificar patrones de comportamiento y desarrollar modelos predictivos que contribuyan a la toma de decisiones basada en datos.
+
+El presente proyecto tiene como objetivo desarrollar un sistema de análisis y predicción utilizando información histórica del campeonato mundial de Fórmula 1. Para ello, se empleó un dataset obtenido de Kaggle, el cual fue almacenado en una base de datos SQLite para facilitar su consulta y procesamiento. Posteriormente, se realizaron tareas de análisis exploratorio, visualización de datos y modelado predictivo mediante herramientas de ciencia de datos en Python.
 
 ## 2. Marco Teórico
 
@@ -20,7 +27,37 @@ Matplotlib es una biblioteca de visualización de datos que permite generar grá
 
 ## 3. Descripción del Dataset
 
-Se utilizó el dataset "Formula 1 World Championship (1950-2024)".
+El dataset utilizado en este proyecto corresponde al conjunto de datos [Formula 1 World Championship (1950-2024)](https://www.kaggle.com/datasets/rohanrao/formula-1-world-championship-1950-2020), disponible en la plataforma Kaggle. Este dataset recopila información histórica completa del Campeonato Mundial de Fórmula 1 desde la temporada inaugural de 1950 hasta la temporada 2024.
+
+La base de datos contiene información detallada sobre los principales elementos que intervienen en las competiciones de Fórmula 1, incluyendo pilotos, escuderías, circuitos, carreras, sesiones de clasificación, tiempos por vuelta, paradas en boxes, resultados de carrera y campeonatos.
+
+La información se encuentra distribuida en múltiples archivos CSV relacionados mediante identificadores únicos, lo que permite modelar una estructura de base de datos relacional. Gracias a esta organización, es posible realizar consultas complejas y análisis históricos sobre el desempeño de pilotos, equipos y competiciones a lo largo de más de siete décadas.
+
+### Principales tablas del dataset
+
+- **drivers.csv:** información de los pilotos participantes.
+- **constructors.csv:** datos de las escuderías o equipos.
+- **circuits.csv:** información de los circuitos donde se desarrollan las carreras.
+- **races.csv:** detalle de cada Gran Premio disputado.
+- **results.csv:** resultados finales de las carreras.
+- **qualifying.csv:** resultados de las sesiones de clasificación.
+- **lap_times.csv:** tiempos registrados vuelta por vuelta.
+- **pit_stops.csv:** información de las paradas en boxes.
+- **driver_standings.csv:** clasificación de pilotos.
+- **constructor_standings.csv:** clasificación de constructores.
+
+### Aplicación en el proyecto
+
+Para el desarrollo del proyecto, los archivos CSV fueron importados y almacenados en una base de datos SQLite con el fin de facilitar la gestión, consulta y análisis de la información mediante lenguaje SQL. Posteriormente, estos datos fueron procesados utilizando Python y diversas librerías de ciencia de datos para llevar a cabo tareas de análisis exploratorio, visualización de datos y modelado predictivo.
+
+### Características generales
+
+- Período cubierto: 1950 - 2024.
+- Dominio: Automovilismo deportivo (Fórmula 1).
+- Formato original: Archivos CSV.
+- Tipo de datos: Estructurados y relacionales.
+- Fuente: Kaggle.
+- Uso principal: análisis histórico, visualización de datos y predicción mediante técnicas de Machine Learning.
 
 ## 4. Descripción de los Pasos Realizados
 
@@ -57,72 +94,3 @@ Se utilizó el dataset "Formula 1 World Championship (1950-2024)".
 - Documentación de SQLite
 - Documentación de Matplotlib
 
-**Análisis de Datos del Campeonato Mundial de Fórmula 1**
-1. Introducción
-El presente proyecto tiene como objetivo analizar información histórica del Campeonato Mundial de Fórmula 1 utilizando herramientas de ciencia de datos. Se empleó JupyterLab como plataforma de desarrollo, archivos CSV como fuente inicial de datos y una base de datos SQLite para el almacenamiento estructurado de la información.
-
-2. Marco Teórico
-Pandas
-Pandas es una biblioteca de Python utilizada para la manipulación y análisis de datos estructurados mediante DataFrames.
-
-SQLite
-SQLite es un sistema de gestión de bases de datos relacional ligero que almacena la información en un único archivo.
-
-Matplotlib
-Matplotlib es una biblioteca de visualización de datos que permite generar gráficos estadísticos y exploratorios.
-
-3. Descripción del Dataset
-Se utilizó el dataset "Formula 1 World Championship (1950-2024)", que contiene información histórica de:
-
-Pilotos
-Carreras
-Circuitos
-Equipos constructores
-Clasificaciones
-Resultados de carrera
-Archivos principales utilizados:
-
-drivers.csv
-races.csv
-results.csv
-circuits.csv
-qualifying.csv
-4. Descripción de los pasos realizados
-Paso 1: Carga de los datos
-Los archivos CSV fueron cargados mediante la biblioteca Pandas para realizar su exploración y análisis.
-
-Paso 2: Creación de la base de datos
-Los archivos CSV fueron almacenados en una base de datos SQLite denominada formula1.db utilizando la función to_sql() de Pandas.
-
-Paso 3: Consulta de información
-Se realizaron consultas sobre los datos almacenados tanto en los archivos CSV como en la base de datos SQLite.
-
-Paso 4: Generación de visualizaciones
-Se empleó Matplotlib para construir gráficos que permitieron explorar y comprender mejor el comportamiento de los datos.
-
-4.1 Visualizaciones Generadas
-Visualización 1: Número de carreras por temporada
-Se observó una tendencia creciente en la cantidad de carreras disputadas por temporada a lo largo de la historia de la Fórmula 1.
-
-Visualización 2: Pilotos con mayor número de participaciones
-Se identificaron los pilotos con mayor cantidad de participaciones en competencias oficiales.
-
-Visualización 3: Distribución de posiciones finales
-Se analizó la frecuencia de las posiciones finales obtenidas por los pilotos.
-
-Visualización 4: Circuitos con mayor número de carreras
-Se identificaron los circuitos que han albergado un mayor número de eventos.
-
-Visualización 5: Consulta desde SQLite
-Se generó una visualización utilizando información recuperada mediante consultas SQL desde la base de datos SQLite.
-
-5. Conclusiones
-Pandas facilitó la carga, transformación y análisis de los datos.
-SQLite permitió centralizar la información en una base de datos estructurada.
-Las visualizaciones permitieron identificar patrones históricos en el campeonato de Fórmula 1.
-La integración entre CSV, SQLite y Python resultó eficiente para el análisis exploratorio de datos.
-6. Bibliografía
-Formula 1 World Championship Dataset (Kaggle)
-Documentación Oficial de Pandas
-Documentación Oficial de SQLite
-Documentación Oficial de Matplotlib
