@@ -1,4 +1,6 @@
-Análisis de Datos del Campeonato Mundial de Fórmula 1
+
+
+**Análisis de Datos del Campeonato Mundial de Fórmula 1**
 1. Introducción
 El presente proyecto tiene como objetivo analizar información histórica del Campeonato Mundial de Fórmula 1 utilizando herramientas de ciencia de datos. Se empleó JupyterLab como plataforma de desarrollo, archivos CSV como fuente inicial de datos y una base de datos SQLite para el almacenamiento estructurado de la información.
 
